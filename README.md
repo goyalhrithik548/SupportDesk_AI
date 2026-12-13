@@ -5,7 +5,6 @@ SupportDesk AI is an internal support-ticket application. Customers submit and t
 ## Project links
 
 - **Public GitHub repository:** _Add the repository URL after publishing the project._
-- **Demo recording:** _Add a link after recording the walkthrough._
 - **Screenshots:** _Add screenshots to `docs/screenshots/` and link them here._
 
 These links are placeholders; no public repository or recording has been created from this workspace.
