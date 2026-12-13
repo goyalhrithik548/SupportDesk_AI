@@ -152,11 +152,11 @@ This workspace was developed with Codex assistance. **Code0 and Claude/Claude Co
 
 Use the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) for 3–5 activities, then record the real session details and independent checks.
 
-1. **Trace ticket creation.** Ask Code0 to trace ticket creation from the Express route through triage, retrieval, and the Mongoose model. _Result: pending._
-2. **Review auth and role checks.** Ask Code0 to review auth and role checks for customer/admin routes. _Result: pending._
-3. **Explain the confidence rules.** Ask Code0 to explain the confidence and `needs-review` rules using sample tickets. _Result: pending._
-4. **Review article matching.** Ask Code0 to review the article matching flow before and after adding a knowledge-base article. _Result: pending._
-5. **Review validation tests.** Ask Code0 to review the backend validation tests and suggest one useful edge case. _Result: pending._
+1. **Trace ticket creation.** Ask Code0 to trace ticket creation from the Express route through triage, retrieval, and the Mongoose model. 
+2. **Review auth and role checks.** Ask Code0 to review auth and role checks for customer/admin routes.
+3. **Explain the confidence rules.** Ask Code0 to explain the confidence and `needs-review` rules using sample tickets. 
+4. **Review article matching.** Ask Code0 to review the article matching flow before and after adding a knowledge-base article. 
+5. **Review validation tests.** Ask Code0 to review the backend validation tests and suggest one useful edge case. 
 
 ### Claude Code task ideas
 
