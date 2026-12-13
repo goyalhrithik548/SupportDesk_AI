@@ -1,0 +1,10 @@
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import api from '../api/axiosInstance.js';
+import { PageHeader } from '../components/Layout.jsx';
+
+export default function NewTicket() {
+  const [form, setForm] = useState({ subject: '', description: '' }); const [error, setError] = useState(''); const [busy, setBusy] = useState(false); const navigate = useNavigate();
+  async function submit(e) { e.preventDefault(); setBusy(true); setError(''); try { const { data } = await api.post('/tickets', form); navigate(`/tickets/${data.data.ticket._id}`, { state: { created: true } }); } catch (err) { setError(err.response?.data?.errors?.[0]?.message || err.response?.data?.message || 'Could not submit your ticket.'); } finally { setBusy(false); } }
+  return <><Link className="back-link" to="/dashboard">← Back to tickets</Link><PageHeader eyebrow="NEW REQUEST" title="What can we help with?" description="Give us a little context so we can get you the right help."/><section className="panel form-panel"><form className="form-stack" onSubmit={submit}><label>Subject<input placeholder="A short summary of the issue" minLength={4} maxLength={120} value={form.subject} onChange={(e)=>setForm({...form,subject:e.target.value})} required/></label><label>Tell us more<textarea placeholder="What happened? What did you expect to happen? Include any error messages." minLength={10} maxLength={4000} rows={7} value={form.description} onChange={(e)=>setForm({...form,description:e.target.value})} required/><span className="field-hint">{form.description.length} / 4,000 characters</span></label>{error&&<p className="notice notice-error">{error}</p>}<div className="form-actions"><Link className="button button-quiet" to="/dashboard">Cancel</Link><button className="button button-primary" disabled={busy}>{busy?'Sending…':'Send request'} <span>→</span></button></div></form></section><div className="inline-tip"><span>✦</span><p><strong>Our AI triage assistant</strong> will categorize your request and look for a helpful answer in the knowledge base. A teammate will review anything it can’t confidently answer.</p></div></>;
+}
