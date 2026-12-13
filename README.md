@@ -52,7 +52,7 @@ The ticket triage service runs on the server while a ticket is created. Retrieva
 
 ## Installation and setup
 
-Open PowerShell in the project directory (`D:\Frigga Cloud`).
+Open PowerShell in the project directory.
 
 1. Install the root, server, and client packages:
 
@@ -140,8 +140,6 @@ Run `npm run seed` first. For an accurate local rule-based demo, leave both `GRO
 6. In the admin knowledge base, create an article titled **“Speed up a slow dashboard”**, with useful troubleshooting content and tags such as `technical`, `slow`, and `loading`. Submit a new slow-dashboard ticket and show the new article as its suggestion. Edit and delete a demo article afterward if appropriate.
 7. Show `/api/health` and run `npm test --prefix server` in the terminal.
 
-Record a 2–3 minute walkthrough using this sequence and add the resulting screenshots/video link above before submission.
-
 ## Screenshots and demonstration
 
 _Pending: add screenshots of customer registration, ticket triage, needs-review escalation, admin inbox filters, admin resolution, and knowledge-base article matching._
@@ -156,13 +154,13 @@ This workspace was developed with Codex assistance. **Code0 and Claude/Claude Co
 
 Use the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) for 3–5 activities, then record the real session details and independent checks.
 
-| Proposed Code0 activity | Personal verification and outcome |
+| Proposed Code0 activity | 
 | --- | --- |
-| Ask Code0 to trace ticket creation from the Express route through triage, retrieval, and the Mongoose model. | _Pending: record what you traced and independently checked in the code._ |
-| Ask Code0 to review auth and role checks for customer/admin routes. | _Pending: verify with the relevant API requests and record the observed status codes._ |
-| Ask Code0 to explain the confidence and `needs-review` rules using sample tickets. | _Pending: compare its explanation with `server/services/triageService.js` and record actual outputs._ |
-| Ask Code0 to review the article matching flow before and after adding a knowledge-base article. | _Pending: run the described ticket examples and record whether the suggestion changed._ |
-| Ask Code0 to review the backend validation tests and suggest one useful edge case. | _Pending: implement or reject the suggestion, run the tests, and record the reason and result._ |
+| Ask Code0 to trace ticket creation from the Express route through triage, retrieval, and the Mongoose model. | 
+| Ask Code0 to review auth and role checks for customer/admin routes. | 
+| Ask Code0 to explain the confidence and `needs-review` rules using sample tickets. | 
+| Ask Code0 to review the article matching flow before and after adding a knowledge-base article. | 
+| Ask Code0 to review the backend validation tests and suggest one useful edge case. |
 
 ### Claude Code task ideas
 
